@@ -8,7 +8,6 @@ class Employee {
     float bonus;
 
 public:
-    // default constructor
     Employee() {
         id = 0;
         name = "unknown";
@@ -16,7 +15,6 @@ public:
         bonus = 0;
     }
 
-    // parameterized constructor
     Employee(int i, string n, float s, float b) {
         id = i;
         name = n;
@@ -34,14 +32,12 @@ public:
 };
 
 int main() {
-    // default constructor
     Employee e1;
-    cout << "--- Default Constructor ---" << endl;
+    cout << "Default Constructor." << endl;
     e1.display();
 
-    // parameterized constructor
     Employee e2(101, "Rahul", 30000, 5000);
-    cout << "\n--- Parameterized Constructor ---" << endl;
+    cout << "Parameterized Constructor." << endl;
     e2.display();
 
     return 0;
