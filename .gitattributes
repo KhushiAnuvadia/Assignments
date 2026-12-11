@@ -1,2 +1,4 @@
-.cpp
-.hpp
+*.cpp linguist-detectable=true
+*.h   linguist-detectable=true
+*.7z  binary
+*.5ms linguist-vendored
