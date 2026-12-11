@@ -1,6 +1,3 @@
-/*Write a program to create an Employee class using default and parameterized
-constructors. Calculate and display the total salary after adding a bonus.*/
-
 #include <iostream>
 using namespace std;
 
